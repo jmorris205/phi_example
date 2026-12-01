@@ -1,0 +1,7 @@
+---
+title: "Bare MD"
+author: "Jonathan Morris"
+date: "2026-12-01"
+output: html_document
+---
+
